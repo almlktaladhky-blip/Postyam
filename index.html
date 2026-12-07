@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="The Secret Archive - A story that never ends">
+  <title>The Secret Archive | Our Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Amiri:wght@400;700&family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+
+  <div class="top-label">
+    <span>CLASSIFIED ARCHIVE</span>
+    <span class="status"><i></i> PRIVATE UNIVERSE</span>
+  </div>
+
+  <main>
+
+    <!-- INTRO -->
+    <section class="intro" id="intro">
+      <div class="intro-content">
+        <div class="symbol">✧</div>
+        <p class="overline">AN UNFINISHED STORY</p>
+        <h1>THE SECRET<br><span>ARCHIVE</span></h1>
+        <div class="gold-line"></div>
+        <p class="intro-ar">
+          ليست كل الحكايات تُروى...
+          بعضها يُحفظ في مكان لا يعرفه أحد.
+        </p>
+        <p class="intro-en">A LITTLE UNIVERSE OF OUR OWN</p>
+        <button class="enter-btn" id="enterBtn">
+          <span>ادخل إلى عالمنا</span>
+          <b>↗</b>
+        </button>
+        <div class="scroll-hint">SCROLL TO DISCOVER</div>
+      </div>
+    </section>
+
+    <!-- MAIN ARCHIVE -->
+    <section class="archive hidden" id="archive">
+
+      <header class="welcome">
+        <span class="section-tag">FILE NO. 001</span>
+        <h2>Welcome to<br><em>Our Universe.</em></h2>
+        <p>هنا لا توجد نهاية مكتوبة...<br>فالحكاية ما زالت مستمرة.</p>
+      </header>
+
+      <!-- MUSIC -->
+      <section class="music-card">
+        <div class="vinyl">♫</div>
+        <div class="music-info">
+          <span class="section-tag">OUR SOUNDTRACK</span>
+          <h3>One song. A thousand memories.</h3>
+          <p>هناك أغانٍ لا نسمعها فقط، بل نتذكر معها أشياء كثيرة.</p>
+          <div class="music-controls">
+            <button id="musicBtn">▶ تشغيل الأغنية</button>
+            <span id="musicStatus">READY TO PLAY</span>
+          </div>
+        </div>
+        <audio id="music" loop preload="none">
+          <source src="assets/music/song.mp3" type="audio/mpeg">
+        </audio>
+      </section>
+
+      <!-- TIME -->
+      <section class="time-section">
+        <span class="section-tag">TIME CAPSULE</span>
+        <h2>Time keeps moving.<br><em>Our story remains.</em></h2>
+        <p class="muted">منذ بداية الحكاية وحتى هذه اللحظة...</p>
+
+        <div class="timer-grid" id="timer">
+          <div class="time-box">
+            <strong id="days">0</strong>
+            <span>DAYS</span>
+          </div>
+          <div class="time-box">
+            <strong id="hours">00</strong>
+            <span>HOURS</span>
+          </div>
+          <div class="time-box">
+            <strong id="minutes">00</strong>
+            <span>MINUTES</span>
+          </div>
+          <div class="time-box">
+            <strong id="seconds">00</strong>
+            <span>SECONDS</span>
+          </div>
+        </div>
+        <p class="since">SINCE DECEMBER 06, 2022</p>
+      </section>
+
+      <!-- HEART -->
+      <section class="heart-section">
+        <span class="section-tag">A LITTLE SECRET</span>
+        <h2>Some things are<br><em>felt, not explained.</em></h2>
+
+        <button class="heart-button" id="heartBtn" aria-label="اكتشف السر">
+          <span>♥</span>
+          <small>PRESS ME</small>
+        </button>
+        <p class="heart-message hidden" id="heartMessage">
+          وسط كل تفاصيل العالم، هناك حكايات تظل لها مكانة خاصة.
+        </p>
+      </section>
+
+      <!-- TIMELINE -->
+      <section class="timeline-section">
+        <span class="section-tag">THE TIMELINE</span>
+        <h2>Pieces of <em>our story.</em></h2>
+        <p class="muted">كل تاريخ هنا يحمل حكاية صغيرة.</p>
+
+        <div class="timeline">
+
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <span class="date">2018</span>
+            <h3>The First Chapter</h3>
+            <p>أول لقاء... وبداية معرفة لم نكن نعرف إلى أين ستصل.</p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <span class="date">06.12.2022</span>
+            <h3>The Beginning</h3>
+            <p>اليوم الذي بدأت فيه حكايتنا بشكل مختلف.</p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <span class="date">30.03.2023</span>
+            <h3>A Special Memory</h3>
+            <p>تاريخ له مكانه الخاص في أرشيفنا.</p>
+          </article>
+
+          <article class="timeline-item future">
+            <div class="timeline-dot"></div>
+            <span class="date">THE FUTURE</span>
+            <h3>To Be Continued...</h3>
+            <p>الفصل القادم لم يُكتب بعد.</p>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- MEMORIES -->
+      <section class="memories-section">
+        <span class="section-tag">MEMORY VAULT</span>
+        <h2>Open a little <em>memory.</em></h2>
+        <p class="muted">اختار صندوقًا، فقد تجد بداخله شيئًا مميزًا.</p>
+
+        <div class="memory-grid">
+          <button class="memory-card" data-memory="0">
+            <span>01</span>
+            <b>✧</b>
+            <small>A LITTLE NOTE</small>
+          </button>
+          <button class="memory-card" data-memory="1">
+            <span>02</span>
+            <b>♡</b>
+            <small>A LITTLE WISH</small>
+          </button>
+          <button class="memory-card" data-memory="2">
+            <span>03</span>
+            <b>∞</b>
+            <small>FOREVER FILE</small>
+          </button>
+        </div>
+      </section>
+
+      <!-- SECRET LETTER -->
+      <section class="letter-section">
+        <span class="section-tag">CONFIDENTIAL LETTER</span>
+        <div class="letter">
+          <span class="letter-star">✧</span>
+          <h2>A letter<br><em>for you.</em></h2>
+          <p>هناك أشياء لا تحتاج إلى مناسبة حتى تُقال.</p>
+          <button id="letterBtn">افتح الرسالة السرية</button>
+          <div id="letterContent" class="letter-content hidden">
+            <div class="gold-line"></div>
+            <p>
+              إلى صاحب هذه الحكاية...
+              <br><br>
+              ربما لا أستطيع أن أضع كل الذكريات في كلمات،
+              لكنني أردت أن أصنع لك مكانًا صغيرًا،
+              يحتفظ ببعض التفاصيل التي تستحق ألا تُنسى.
+              <br><br>
+              وكلما عدت إلى هنا، ستجد أن هناك دائمًا فصلًا جديدًا ينتظر أن يُكتب.
+            </p>
+            <span class="signature">ENDLESS CHAPTERS ✧</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SURPRISE -->
+      <section class="surprise-section">
+        <span class="section-tag">UNKNOWN FILE</span>
+        <h2>Something is<br><em>waiting for you.</em></h2>
+        <p class="muted">لا أحد يعرف ماذا ستجد في المرة القادمة.</p>
+        <button id="surpriseBtn" class="surprise-btn">
+          اكتشف المفاجأة ✧
+        </button>
+        <p id="surpriseMessage" class="surprise-message hidden"></p>
+      </section>
+
+      <!-- END -->
+      <footer>
+        <div class="footer-symbol">✧</div>
+        <h2>TO BE CONTINUED...</h2>
+        <p>Some stories never really end.</p>
+        <span>THE SECRET ARCHIVE · EST. 2022</span>
+      </footer>
+
+    </section>
+  </main>
+
+  <!-- POPUP -->
+  <div class="popup hidden" id="popup">
+    <div class="popup-card">
+      <button class="close-popup" id="closePopup">×</button>
+      <span class="popup-symbol">✧</span>
+      <p class="section-tag">A MEMORY UNLOCKED</p>
+      <p id="popupText"></p>
+      <button class="popup-close-btn" id="popupOkay">إغلاق</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
